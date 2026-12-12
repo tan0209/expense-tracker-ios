@@ -1,19 +1,18 @@
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import React from 'react';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { ExpenseProvider } from '@/context/ExpenseContext';
 
 export default function RootLayout() {
   return (
-    <>
-      <StatusBar style="auto" />
-      <Stack
-        screenOptions={{
-          headerStyle: { backgroundColor: '#F8FAFC' },
-          headerShadowVisible: false,
-          headerTitleStyle: { fontWeight: '600', color: '#0F172A' },
-        }}
-      >
-        <Stack.Screen name="index" options={{ title: 'Expenses' }} />
-      </Stack>
-    </>
+    <SafeAreaProvider>
+      <ExpenseProvider>
+        <StatusBar style="dark" />
+        <Stack screenOptions={{ headerShown: false }}>
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        </Stack>
+      </ExpenseProvider>
+    </SafeAreaProvider>
   );
 }

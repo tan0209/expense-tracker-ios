@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "Expense Tracker",
+    "name": "Auto Chi Tiêu",
     "slug": "expense-tracker-ios",
     "version": "1.0.0",
-    "scheme": "expense-tracker",
+    "scheme": "auto-chi-tieu",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
